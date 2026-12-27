@@ -1,0 +1,17 @@
+# Security policy
+
+This policy covers every repository in the switchyard-hq organisation that has no policy of its own.
+
+## Supported versions
+
+Switchyard is pre-1.0 and has no releases yet. Security fixes go into each repository's `main`.
+
+## Reporting a vulnerability
+
+Please **do not open a public issue**. Use GitHub's private vulnerability reporting: on the affected repository, go to **Security → Report a vulnerability**. If you are not sure which repository it is, report it on [switchyard](https://github.com/switchyard-hq/switchyard).
+
+You should get a first response within 7 days. Please include steps to reproduce and the impact you expect.
+
+## Data policy
+
+Switchyard never stores or logs the text of prompts or completions, and credentials are never written to logs, traces or error messages.
