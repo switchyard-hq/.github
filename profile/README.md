@@ -1,0 +1,15 @@
+# Switchyard
+
+**A self-hosted LLM traffic control plane.** Switchyard sits between your applications and LLM providers. Every team gets its own API key, rate limit and monthly budget, calls fail over between providers and keys without the application noticing, and finance sees exactly what each team spends. Applications keep using any OpenAI-compatible SDK.
+
+| Repo | What it owns |
+|---|---|
+| [switchyard](https://github.com/switchyard-hq/switchyard) | Start here: the contracts between the services, the local stack (Compose, the edge, monitoring), the acceptance tests, the runbooks |
+| [llm-gateway](https://github.com/switchyard-hq/llm-gateway) | `/v1/chat/completions`: team keys, rate limits, budgets, the model chain with retries, fallback and breakers |
+| [team-manager](https://github.com/switchyard-hq/team-manager) | Teams, their limits and budgets, API keys and the audit log |
+| [usage-ledger](https://github.com/switchyard-hq/usage-ledger) | Every call's usage, once each; spend reports and each team's month-to-date spend |
+| [admin-console](https://github.com/switchyard-hq/admin-console) | The operator's web app |
+
+The services talk only through the contracts in the switchyard repo: Kafka events and internal HTTP APIs. Each owns its own data.
+
+To run it all on your machine, follow [Getting started](https://github.com/switchyard-hq/switchyard#getting-started). Switchyard is licensed under Apache 2.0.
