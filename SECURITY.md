@@ -8,7 +8,7 @@ Switchyard is pre-1.0 and has no releases yet. Security fixes go into each repos
 
 ## Reporting a vulnerability
 
-Please **do not open a public issue**. Use GitHub's private vulnerability reporting: on the affected repository, go to **Security → Report a vulnerability**. If you are not sure which repository it is, report it on [switchyard](https://github.com/switchyard-hq/switchyard).
+Please **do not open a public issue**. Use GitHub's private vulnerability reporting: on the affected repository, go to **Security → Report a vulnerability**. If you are not sure which repository it is, report it on [switchyard-platform](https://github.com/switchyard-hq/switchyard-platform).
 
 You should get a first response within 7 days. Please include steps to reproduce and the impact you expect.
 

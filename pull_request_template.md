@@ -16,4 +16,4 @@
 - [ ] New behaviour has logs (once, at the edge), metrics and, if it can page, an alert with a runbook entry
 - [ ] Errors are wrapped and handled once
 - [ ] No secrets, API keys or prompt text are logged
-- [ ] API docs, contracts and README updated where behaviour, endpoints or operations changed; a contract change lands in the switchyard repo first
+- [ ] API docs, contracts and README updated where behaviour, endpoints or operations changed; a contract change lands in the switchyard-platform repo first
