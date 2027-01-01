@@ -9,6 +9,9 @@
 | [team-manager](https://github.com/switchyard-hq/team-manager) | Teams, their limits and budgets, API keys and the audit log |
 | [usage-ledger](https://github.com/switchyard-hq/usage-ledger) | Every call's usage, once each; spend reports and each team's month-to-date spend |
 | [admin-console](https://github.com/switchyard-hq/admin-console) | The operator's web app |
+| [knowledge-base](https://github.com/switchyard-hq/knowledge-base) | Optional. `/v1/knowledge/query`: answers from your company's files, with checked sources; pay and personal data kept out |
+| [agent-runner](https://github.com/switchyard-hq/agent-runner) | Optional. `/v1/agents/runs`: AI agents that research a goal in those files and draft a ticket a person approves |
+| [go-service-kit](https://github.com/switchyard-hq/go-service-kit) | The library the three Go services share |
 
 The services talk only through the contracts in the switchyard repo: Kafka events and internal HTTP APIs. Each owns its own data.
 
