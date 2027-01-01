@@ -6,7 +6,7 @@
 |---|---|
 | [switchyard-platform](https://github.com/switchyard-hq/switchyard-platform) | Start here: the contracts between the services, the local stack (Compose, the edge, monitoring), the acceptance tests, the runbooks |
 | [llm-gateway](https://github.com/switchyard-hq/llm-gateway) | `/v1/chat/completions`: team keys, rate limits, budgets, the model chain with retries, fallback and breakers |
-| [team-manager](https://github.com/switchyard-hq/team-manager) | Teams, their limits and budgets, API keys and the audit log |
+| [team-manager](https://github.com/switchyard-hq/team-manager) | Teams, their limits and budgets, API keys, the people who may use the console and the audit log |
 | [usage-ledger](https://github.com/switchyard-hq/usage-ledger) | Every call's usage, once each; spend reports and each team's month-to-date spend |
 | [admin-console](https://github.com/switchyard-hq/admin-console) | The operator's web app |
 | [knowledge-base](https://github.com/switchyard-hq/knowledge-base) | Optional. `/v1/knowledge/query`: answers from your company's files, with checked sources; pay and personal data kept out |
