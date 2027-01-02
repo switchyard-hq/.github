@@ -11,7 +11,7 @@
 | [admin-console](https://github.com/switchyard-hq/admin-console) | The operator's web app |
 | [knowledge-base](https://github.com/switchyard-hq/knowledge-base) | Optional. `/v1/knowledge/query`: answers from your company's files, with checked sources; pay and personal data kept out |
 | [agent-runner](https://github.com/switchyard-hq/agent-runner) | Optional. `/v1/agents/runs`: AI agents that research a goal in those files and draft a ticket a person approves |
-| [go-service-kit](https://github.com/switchyard-hq/go-service-kit) | The library the three Go services share |
+| [go-service-kit](https://github.com/hammadallauddin/go-service-kit) | The library the three Go services share |
 
 The services talk only through the contracts in the switchyard-platform repo: Kafka events and internal HTTP APIs. Each owns its own data.
 
